@@ -1,0 +1,10 @@
+# Do not copy the Git history into the container
+.git
+.gitignore
+# No need for documentation inside the container
+README.md
+# Screenshots are not part of the app
+screenshots/
+# Operating system junk files
+.DS_Store
+Thumbs.db
